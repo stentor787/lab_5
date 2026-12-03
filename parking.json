@@ -1,0 +1,84 @@
+{
+  "parking": {
+    "name": "Парковка автомобилей",
+    "address": "г. Караганда",
+    "totalPlaces": 5
+  },
+  "tariffs": [
+    {
+      "category": "легковой",
+      "pricePerHour": 500
+    },
+    {
+      "category": "грузовой",
+      "pricePerHour": 1000
+    },
+    {
+      "category": "спецтранспорт",
+      "pricePerHour": 700
+    }
+  ],
+  "places": [
+    {
+      "id": 1,
+      "number": 1,
+      "status": "свободно",
+      "vehicleId": null
+    },
+    {
+      "id": 2,
+      "number": 2,
+      "status": "занято",
+      "vehicleId": 1
+    },
+    {
+      "id": 3,
+      "number": 3,
+      "status": "свободно",
+      "vehicleId": null
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "status": "свободно",
+      "vehicleId": null
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "status": "свободно",
+      "vehicleId": null
+    }
+  ],
+  "vehicles": [
+    {
+      "id": 1,
+      "licensePlate": "123ABC01",
+      "category": "легковой"
+    },
+    {
+      "id": 3,
+      "licensePlate": "43434343",
+      "category": "легковой"
+    }
+  ],
+  "sessions": [
+    {
+      "id": 1,
+      "vehicleId": 1,
+      "placeId": 2,
+      "entryTime": "2026-10-22 09:00",
+      "exitTime": null,
+      "cost": 0
+    }
+  ],
+  "operationLog": [
+    {
+      "id": 1,
+      "operation": "Въезд автомобиля",
+      "vehicleId": 1,
+      "description": "Автомобиль 123ABC01 занял место № 2",
+      "dateTime": "2026-10-22 09:00"
+    }
+  ]
+}
